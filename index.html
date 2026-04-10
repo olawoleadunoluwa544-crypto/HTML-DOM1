@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Activity</title>
+</head>
+<body>
+
+    <h1 id="pageTitle">Welcome to My Webpage</h1>
+
+    <button onclick="copyTitle()">Click Me</button>
+
+    <p id="p1"></p>
+    <p id="p2"></p>
+
+    <script>
+        function copyTitle() {
+            let titleText = document.getElementById("pageTitle").textContent;
+            document.getElementById("p1").textContent = titleText;
+        }
+    </script>
+
+</body>
+</html>
